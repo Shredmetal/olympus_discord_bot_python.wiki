@@ -2,7 +2,15 @@
 
 ![image](https://github.com/user-attachments/assets/52dd7474-7dfe-489e-99df-f582c83d210f)
 
-Once you use the support command, bot opens a thread and pings yo ass:
+Alternatively, if you are an admin, olympian, or developer, you can use the bot to open a support thread for a user:
+
+![image](https://github.com/user-attachments/assets/1d07e0e5-8f4f-4b9d-8347-95b35ec451f0)
+
+Click on the word 'user' to get this, and start typing the user's username and discord will show you matching users:
+
+![image](https://github.com/user-attachments/assets/a3e60b45-1654-4a69-b3d5-03c732ffbfec)
+
+Once you use the support command, bot opens a thread and pings the user it's supposed to be supporting:
 
 ![image](https://github.com/user-attachments/assets/f0f5ac35-aad5-4041-84ea-d8e90c7261d1)
 ![image](https://github.com/user-attachments/assets/d3996abc-5486-42fd-a58e-73dfb9cc856f)
@@ -96,6 +104,7 @@ If there are problems, it will report it:
 
 ![image](https://github.com/user-attachments/assets/ea63eb33-da11-40e3-a108-291fab0829f8)
 
-Work in progress - dcs.log parsing
+![image](https://github.com/user-attachments/assets/20090b80-155b-4500-ba53-e2a13f145594)
+
 
 
